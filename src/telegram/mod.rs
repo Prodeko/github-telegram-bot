@@ -17,6 +17,7 @@ pub async fn send_message<'a, 'b>(
     let message_body = SendMessageRequest {
         chat_id: chat_id,
         text: message.to_owned(),
+        disable_web_page_preview: Some(true),
         parse_mode: Some("Markdown".to_string()),
         ..Default::default()
     };
